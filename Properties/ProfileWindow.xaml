@@ -1,0 +1,19 @@
+<Window x:Class="pr14a.ProfileWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Личный кабинет" Height="300" Width="400"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="20">
+        <StackPanel>
+            <TextBlock Text="Личный кабинет" FontSize="18" FontWeight="Bold" 
+                      HorizontalAlignment="Center" Margin="0,0,0,20"/>
+
+            <TextBlock x:Name="txtUserInfo" FontSize="14" TextWrapping="Wrap" 
+                      Margin="0,0,0,20"/>
+
+            <Button x:Name="btnBack" Content="Назад" 
+                   Click="btnBack_Click" Height="30" 
+                   Background="LightGray" Margin="0,10,0,0"/>
+        </StackPanel>
+    </Grid>
+</Window>
